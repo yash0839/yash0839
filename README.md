@@ -47,7 +47,6 @@ Currently, I'm expanding my skills in **Python and AI Engineering** while contin
 ## 📚 Currently Learning
 
 - 🤖 **AI Engineering**
-- 🐍 **Python**
 - 🧠 AI & Machine Learning fundamentals
 - ⚛️ Improving **React.js** development
 - 💡 Building better real-world web applications
